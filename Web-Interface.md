@@ -16,5 +16,7 @@ In addition, the Web Interface should be able to:
 
 Setup:
 1. Clone the code into the Raspberry Pi.
+
 2. Run the Node.js files move.js and main.js
+
 3. Connect to the server through port 3000
