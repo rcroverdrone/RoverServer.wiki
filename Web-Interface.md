@@ -17,7 +17,7 @@ The Web Interface of the Rover Server is designed to be the interface that is de
 Setup:
 
 1. Clone the code into the Raspberry Pi.
-<pre>    git clone https://github.com/erwang01/RoverServer.git
-    git checkout node </pre>
+<pre>git clone https://github.com/erwang01/RoverServer.git
+git checkout node </pre>
 2. Run the Node.js files move.js and main.js
 3. Connect to the server through port 3000
