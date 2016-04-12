@@ -15,6 +15,7 @@ The Web Interface of the Rover Server is designed to be the interface that is de
 * Mobile Version
 
 **Setup:**
+
 1. Install Node.js and supporting libraries: Serial Port.
     Follow instructions from [here](https://github.com/voodootikigod/node-serialport/wiki)
 2. Clone the code into the Raspberry Pi.
