@@ -20,4 +20,7 @@ Setup:
 <pre>git clone https://github.com/erwang01/RoverServer.git
 git checkout node </pre>
 2. Run the Node.js files move.js and main.js
+<pre> node move.js </pre>
+And on another terminal,
+<pre> node main.js </pre>
 3. Connect to the server through port 3000
