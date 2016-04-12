@@ -1,0 +1,20 @@
+The Web Interface of the Rover Server is designed to be the interface that is deployed with the final product. 
+
+This interface needs to be able to:
+* Control the Rover with the keyboard
+* Display a live feed of the camera
+* Take Pictures
+* Move the Camera
+* Display the Status of the Rover
+
+In addition, the Web Interface should be able to:
+* Download images and videos taken by the Rover's Camera
+* Adjust the Camera's settings
+* Enable/Disable the Rover
+* Drive with Joystick
+* Mobile Version
+
+Setup:
+1. Clone the code into the Raspberry Pi.
+2. Run the Node.js files move.js and main.js
+3. Connect to the server through port 3000
