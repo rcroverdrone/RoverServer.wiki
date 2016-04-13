@@ -16,12 +16,13 @@ The Web Interface of the Rover Server is designed to be the interface that is de
 
 **Setup:**
 
-1. Install Node.js and supporting libraries: Serial Port.
-
-    Follow instructions from [here](https://github.com/nebrius/raspi-io/wiki/Getting-a-Raspberry-Pi-ready-for-NodeBots#installing-nodejs) to install node.
-2. Clone the code into the Raspberry Pi.
+1. Clone the code into the Raspberry Pi.
 <pre>git clone https://github.com/erwang01/RoverServer.git
 git checkout node </pre>
+2. Install Node.js
+    Follow instructions from [here](https://github.com/nebrius/raspi-io/wiki/Getting-a-Raspberry-Pi-ready-for-NodeBots#installing-nodejs) to install node.
+    Then run the following lines within the RoverServer directory.
+<pre> npm install </pre>
 3. Run the Node.js files move.js and main.js
 <pre> node move.js </pre>
 And on another terminal,
