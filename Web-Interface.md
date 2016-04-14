@@ -22,7 +22,7 @@ git checkout node </pre>
 2. Follow instructions from [here](https://github.com/nebrius/raspi-io/wiki/Getting-a-Raspberry-Pi-ready-for-NodeBots#installing-nodejs) to install node.  
 3. Then run the following line within the RoverServer directory to install supporting packages. This may take a while.
 <pre> npm install </pre>
-4. Set up static ip for your Raspberry Pi either on your DHCP server or on the Pi itself.
+4. Set up static ip for your Raspberry Pi either on your DHCP server or on the Pi itself.  
 Note: currently assumed ip address is 192.168.15.149
 5. Run the Node.js files move.js and main.js
 <pre> node move.js </pre>
